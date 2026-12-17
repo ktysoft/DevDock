@@ -23,6 +23,7 @@ DevDock; hızlı erişim, proje envanteri, Git/GitHub yönetimi, çoklu hesap, I
 - [Güvenlik ilkeleri](#güvenlik-ilkeleri)
 - [Dokümantasyon](#dokümantasyon)
 - [Sınırlar](#sınırlar)
+- [Geliştirici](#geliştirici)
 - [Lisans](#lisans)
 
 ## Özellikler
@@ -166,5 +167,12 @@ Katkı kuralları: [`CONTRIBUTING.md`](CONTRIBUTING.md). Değişiklik geçmişi:
 - Bulut eşitleme, dağıtım ve eklenti sistemi ileriki aşamalara bırakılmıştır.
 - Test kapıları geçmeden hiçbir sürüm hazır sayılmaz.
 
+## Geliştirici
+**Kutay Öztürk**
+
+- Web sitesi: [ktysoft.com.tr](https://ktysoft.com.tr)
+- GitHub: [@kutayozturk](https://github.com/kutayozturk)
+- Depo: [github.com/kutayozturk/DevDock](https://github.com/kutayozturk/DevDock)
+
 ## Lisans
-DevDock [MIT Lisansı](LICENSE) ile lisanslanmıştır.
+DevDock [MIT Lisansı](LICENSE) ile lisanslanmıştır. © 2026 Kutay Öztürk

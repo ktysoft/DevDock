@@ -1,0 +1,15 @@
+# Release checklist — gerçek kanıt olmadan işaretleme
+- [ ] P0–P7 required kayıtlarının tümü verified; P8 deferred.
+- [ ] Windows temiz kurulum / upgrade / uninstall smoke.
+- [ ] İki GitHub hesaplı gerçek SSH ve HTTPS testleri, yanlış hesaba fallback yok.
+- [ ] Dirty, divergent, missing upstream, force-updated, race senaryolarında kaynak korundu.
+- [ ] Unicode ve özel karakterli path/argv; custom tool güvenlik testi.
+- [ ] Credentials SQLite, logs, backup, argv ve UI'da yok.
+- [ ] DB migration rollback ve restore drill.
+- [ ] UI accessibility, high DPI, tray, shortcut, offline, performance ölçümü.
+- [ ] Lint, typecheck, UI/Rust tests, fmt, clippy, CI ve Windows package kanıtları.
+- [ ] Dependency audit, secret scan, high/critical findings çözülmüş.
+- [ ] User guide, changelog, known limitations ve artifact hash.
+- [ ] Signed updater gerçek ortamda test edildi veya disabled; installer signing durumu bildirildi.
+- [ ] Kullanıcı ürün lisansı/publisher ve dağıtım kanalını onayladı.
+- [ ] Public push/release ayrı onaylandı.

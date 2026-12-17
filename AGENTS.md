@@ -1,0 +1,2 @@
+# Agent instructions
+Follow `CLAUDE.md` as the canonical project policy. Read `planning/STATUS.md`, the relevant requirement IDs in `planning/REQUIREMENTS.csv`, and module docs before editing. Do not assume access to the user's other repositories. Work locally, preserve user changes, do not publish or change credentials without explicit authorization. Report evidence and update status. All requirements apply to non-Claude coding agents as well.

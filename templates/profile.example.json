@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "name": "AI ile güvenli çalışma",
+  "approved": false,
+  "steps": [
+    {
+      "kind": "verify_account",
+      "required": true
+    },
+    {
+      "kind": "safe_update",
+      "required": true
+    },
+    {
+      "kind": "open_tool",
+      "toolKind": "vscode",
+      "required": true
+    },
+    {
+      "kind": "open_tool",
+      "toolKind": "claude",
+      "sessionMode": "continue",
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Security invariants
+Always follow CLAUDE.md and docs/10-security.md. Never expose tokens, run arbitrary untrusted commands, use force push/hard reset/clean, or mutate global identity. Permission rules are defense in depth, not a sandbox. Do not bypass them with another executable or shell syntax. Test only temporary repos and explicitly authorized accounts. Report any unverifiable identity and fail closed.

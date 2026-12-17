@@ -11,5 +11,5 @@
 - [ ] Dependency audit, secret scan, high/critical findings çözülmüş.
 - [ ] User guide, changelog, known limitations ve artifact hash.
 - [ ] Signed updater gerçek ortamda test edildi veya disabled; installer signing durumu bildirildi.
-- [ ] Kullanıcı ürün lisansı/publisher ve dağıtım kanalını onayladı.
+- [ ] Ürün lisansı MIT (ADR-009); kullanıcı publisher ve dağıtım kanalını onayladı.
 - [ ] Public push/release ayrı onaylandı.

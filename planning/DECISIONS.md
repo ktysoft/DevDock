@@ -9,6 +9,7 @@
 | ADR-006 | MVP P0–P4, v1 P5–P7, P8 ayrı | Hızlı erişim çekirdeğini koru | Önerilen |
 | ADR-007 | PinQuick birebir kopya değil | Kaynak yok | Varsayım |
 | ADR-008 | SQLite Rust-owned, vault refs only | Tek yazıcı ve güvenlik | Önerilen |
+| ADR-009 | Ürün lisansı MIT | Kullanıcı kararı (2026-12-17) | Kabul |
 
 | Risk | Etki | Azaltım |
 |---|---|---|

@@ -4,6 +4,7 @@
 
 ![Durum](https://img.shields.io/badge/durum-plan%20hazır%20·%20P0%20başlamadı-lightgrey)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D6)
+![Lisans](https://img.shields.io/badge/lisans-MIT-green)
 ![Stack](https://img.shields.io/badge/stack-Tauri%202%20·%20Rust%20·%20React%20·%20TypeScript-24C8DB)
 
 DevDock; hızlı erişim, proje envanteri, Git/GitHub yönetimi, çoklu hesap, IDE/AI başlatıcısı ve proje hafızasını birleştiren **yerel (local-first), Windows öncelikli bir masaüstü uygulamasıdır**. IDE, CLI ürünü, Jira, CRM veya bulut kod barındırma hizmeti değildir.
@@ -166,4 +167,4 @@ Katkı kuralları: [`CONTRIBUTING.md`](CONTRIBUTING.md). Değişiklik geçmişi:
 - Test kapıları geçmeden hiçbir sürüm hazır sayılmaz.
 
 ## Lisans
-Ürün lisansı henüz seçilmedi (bkz. [`planning/STATUS.md`](planning/STATUS.md)). Lisans belirlenene kadar tüm hakları saklıdır; kod izin olmadan kopyalanamaz, dağıtılamaz veya değiştirilemez.
+DevDock [MIT Lisansı](LICENSE) ile lisanslanmıştır.
